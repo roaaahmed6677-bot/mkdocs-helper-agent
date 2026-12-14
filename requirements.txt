@@ -1,0 +1,7 @@
+langgraph
+langchain-ollama
+langchain-chroma
+chromadb
+langchain-text-splitters
+jupyter
+tzdata
